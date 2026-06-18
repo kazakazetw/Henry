@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>番茄鐘</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="hero-brand">
+          <img class="dragon-mascot" src="assets/energy-dragon-cutout.png" alt="原創能量龍" />
+          <div class="title-stack">
+          <p class="date-label" id="todayLabel"></p>
+            <div class="anime-title" aria-label="Dragon Timer Z">
+              <span>DRAGON</span>
+              <span>TIMER</span>
+              <b>Z</b>
+            </div>
+            <h1>七星能量雷達番茄鐘</h1>
+          </div>
+        </div>
+        <div class="session-count">
+          <span id="doneCount">0</span>
+          <small>輪完成</small>
+        </div>
+      </header>
+
+      <section class="workspace" aria-label="番茄鐘工作區">
+        <section class="timer-panel">
+          <div class="mode-tabs" role="tablist" aria-label="模式">
+            <button class="mode-tab active" data-mode="focus" type="button">專注</button>
+            <button class="mode-tab" data-mode="short" type="button">短休息</button>
+            <button class="mode-tab" data-mode="long" type="button">長休息</button>
+          </div>
+
+          <div class="timer-card">
+            <div class="progress-ring" aria-label="倒數進度">
+              <div class="radar-grid" aria-hidden="true"></div>
+              <div class="radar-sweep" aria-hidden="true"></div>
+              <div class="energy-orbs" aria-hidden="true">
+                <span class="orb orb-1"><i>★</i></span>
+                <span class="orb orb-2"><i>★</i><i>★</i></span>
+                <span class="orb orb-3"><i>★</i><i>★</i><i>★</i></span>
+                <span class="orb orb-4"><i>★</i><i>★</i><i>★</i><i>★</i></span>
+                <span class="orb orb-5"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span>
+                <span class="orb orb-6"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span>
+                <span class="orb orb-7"><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i><i>★</i></span>
+              </div>
+              <svg viewBox="0 0 220 220" aria-hidden="true">
+                <circle class="ring-track" cx="110" cy="110" r="96"></circle>
+                <circle class="ring-progress" id="progressCircle" cx="110" cy="110" r="96"></circle>
+              </svg>
+              <div class="time-stack">
+                <span class="mode-name" id="modeName">專注時間</span>
+                <strong id="timeLeft">25:00</strong>
+              </div>
+            </div>
+
+            <div class="controls">
+              <button class="primary-button" id="toggleButton" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 5v14l11-7z"></path>
+                </svg>
+                開始
+              </button>
+              <button class="icon-button" id="resetButton" type="button" aria-label="重設">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20 12a8 8 0 1 1-2.34-5.66"></path>
+                  <path d="M20 4v6h-6"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="session-dots" id="sessionDots" aria-label="本輪進度"></div>
+          </div>
+        </section>
+
+        <aside class="task-panel" aria-label="任務清單">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-label">今日任務</p>
+              <h2>專注清單</h2>
+            </div>
+            <span id="taskCount">0</span>
+          </div>
+
+          <form class="task-form" id="taskForm">
+            <input id="taskInput" type="text" autocomplete="off" placeholder="輸入下一件要完成的事" />
+            <button type="submit" aria-label="新增任務">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 5v14"></path>
+                <path d="M5 12h14"></path>
+              </svg>
+            </button>
+          </form>
+
+          <ul class="task-list" id="taskList"></ul>
+        </aside>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
