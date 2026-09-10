@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台湾テスト販売パッケージ｜KAZAKAZE</title>
+
+<!-- ============================================================
+     編集エリア：価格・条件はここだけ直せば全ページに反映されます
+     ============================================================ -->
+<script>
+const CONFIG = {
+  version: "v2.0（2026-09-10）",
+  eventName: "福岡バイオコミュニティ 海外商談会 in 台北（2026.9.10）",
+  validUntil: "2026年10月31日",
+
+  // テスト販売パッケージ（3ヶ月・一括・税別）
+  priceRegular: "480,000",
+  priceSpecial: "380,000",
+
+  // 販売手数料（純売上に対する段階制・月間出荷件数ベース）
+  commission: [
+    { range: "1〜150 件", rate: "32%" },
+    { range: "151〜300 件", rate: "31%" },
+    { range: "301〜500 件", rate: "29%" },
+    { range: "500 件以上", rate: "27%" },
+  ],
+
+  // 食品・化粧品 法規対応オプション
+  optionPriceFrom: "120,000",
+
+  // テスト後：年間EC運営契約の年間運営費レンジ（通常価格ベース）
+  annualFeeRange: "NT$108,000 〜 238,000",
+
+  // 連絡先
+  companyJa: "潮風間家居有限公司（KAZAKAZE）",
+  contactName: "林 政宏（Lin Cheng-Hung）",
+  contactEmail: "[メールアドレスを入力]",
+  contactNote: "日本語でお問い合わせいただけます",
+};
+</script>
+
+<style>
+  :root {
+    --coral: #D9705A;
+    --coral-dark: #B84A33;
+    --coral-light: #FBEDE8;
+    --red: #8E1F1F;
+    --bluegray: #6F93A8;
+    --bluegray-light: #E9EFF3;
+    --ink: #2B2B2B;
+    --muted: #6B6B6B;
+    --line: #E3DDD8;
+    --bg: #F6F3F0;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #CFCFCF; }
+  body {
+    font-family: "Noto Sans CJK JP", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    color: var(--ink);
+    font-size: 8.4pt;
+    line-height: 1.42;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 210mm; min-height: 297mm; margin: 0 auto; background: #fff;
+    padding: 8mm 10mm 7mm;
+    display: flex; flex-direction: column; gap: 2.1mm;
+  }
+  @page { size: A4; margin: 0; }
+  @media print { html, body { background: #fff; } .page { margin: 0; } }
+
+  /* ---------- ヘッダー ---------- */
+  .header { display: flex; justify-content: space-between; align-items: flex-start; gap: 6mm; border-bottom: 2px solid var(--coral); padding-bottom: 1.8mm; }
+  .eyebrow { font-size: 7.4pt; color: var(--coral-dark); letter-spacing: .04em; font-weight: 700; }
+  h1 { margin: .4mm 0 .6mm; font-size: 18.5pt; line-height: 1.15; letter-spacing: .02em; font-weight: 700; }
+  .subtitle { font-size: 9pt; color: var(--ink); }
+  .brand { text-align: right; flex: 0 0 auto; }
+  .brand img { width: 16mm; height: 16mm; object-fit: contain; display: block; margin-left: auto; }
+  .brand .co { font-size: 7.2pt; color: var(--muted); margin-top: .5mm; }
+
+  /* ---------- 共通 ---------- */
+  .lead { background: var(--coral-light); border-left: 3px solid var(--coral); padding: 1.8mm 3mm; font-size: 8.6pt; }
+  .lead strong { color: var(--coral-dark); }
+  h2 { margin: 0 0 1.2mm; font-size: 9.6pt; font-weight: 700; display: flex; align-items: center; gap: 1.6mm; }
+  h2::before { content: ""; width: 2.2mm; height: 2.2mm; background: var(--coral); display: inline-block; }
+  .muted { color: var(--muted); }
+  .note { font-size: 7.2pt; color: var(--muted); margin-top: 1.2mm; }
+  .cols { display: grid; gap: 2mm 4mm; }
+  .cols-2 { grid-template-columns: 1.35fr 1fr; }
+  .cols-2e { grid-template-columns: 1fr 1fr; }
+  .cols-3 { grid-template-columns: 1fr 1fr 1fr; }
+  .cols-4 { grid-template-columns: repeat(4, 1fr); }
+
+  /* ---------- 仕組み ---------- */
+  .flow { display: grid; grid-template-columns: 1fr 12px 1fr 12px 1.2fr 12px 1fr; align-items: stretch; gap: 1mm; }
+  .step { background: var(--bg); border: 1px solid var(--line); border-radius: 1.5mm; padding: 1.4mm 2mm; }
+  .step.hl { background: var(--coral-light); border-color: #EFC2B5; }
+  .step .n { font-size: 6.8pt; color: var(--coral-dark); font-weight: 700; }
+  .step .t { font-weight: 700; font-size: 8.8pt; margin: .3mm 0 .5mm; }
+  .step .d { font-size: 7.4pt; color: var(--muted); line-height: 1.35; }
+  .arrow { display: flex; align-items: center; justify-content: center; color: var(--coral); font-weight: 700; font-size: 11pt; }
+
+  /* ---------- パッケージ内容 ---------- */
+  .items { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1.1mm; }
+  .items li { display: grid; grid-template-columns: 6mm 1fr; gap: 1.6mm; align-items: start; }
+  .items .num { width: 6mm; height: 6mm; border-radius: 50%; background: var(--coral); color: #fff; font-weight: 700; font-size: 8.5pt; display: flex; align-items: center; justify-content: center; }
+  .items .t { font-weight: 700; font-size: 9pt; }
+  .items .d { font-size: 7.6pt; color: var(--muted); line-height: 1.35; }
+
+  /* ---------- 価格ボックス ---------- */
+  .price { background: var(--red); color: #fff; border-radius: 2mm; padding: 2.5mm 3.2mm 2.2mm; }
+  .price .cap { font-size: 8pt; opacity: .92; font-weight: 700; }
+  .price .reg { font-size: 8pt; opacity: .85; margin-top: 1.4mm; }
+  .price .reg s { opacity: .9; }
+  .price .big { font-size: 20pt; font-weight: 700; line-height: 1.1; margin: .4mm 0 .2mm; letter-spacing: .01em; }
+  .price .big small { font-size: 9pt; font-weight: 700; margin-left: 1mm; }
+  .price .tag { display: inline-block; background: #fff; color: var(--red); font-weight: 700; font-size: 7.4pt; padding: .4mm 1.8mm; border-radius: 1mm; margin-top: 1mm; }
+  .price .inc { font-size: 7.2pt; opacity: .92; margin-top: 1.8mm; line-height: 1.4; border-top: 1px solid rgba(255,255,255,.35); padding-top: 1.4mm; }
+  .fees { margin-top: 1.6mm; border: 1px solid var(--line); border-radius: 1.5mm; padding: 1.5mm 2.4mm; }
+  .fees .h { font-weight: 700; font-size: 8.4pt; margin-bottom: .8mm; }
+  table.comm { width: 100%; border-collapse: collapse; font-size: 7.6pt; }
+  table.comm td { padding: .5mm 0; border-bottom: 1px dashed var(--line); }
+  table.comm td:last-child { text-align: right; font-weight: 700; color: var(--coral-dark); }
+  table.comm tr:last-child td { border-bottom: 0; }
+
+  /* ---------- オプション / 展開 ---------- */
+  .box { border: 1px solid var(--line); border-radius: 1.5mm; padding: 1.6mm 2.4mm; background: #fff; }
+  .box.warn { border-color: #EFC2B5; background: #FFF9F7; }
+  .box .h { font-weight: 700; font-size: 8.8pt; margin-bottom: .8mm; color: var(--coral-dark); }
+  .box ul { margin: 0; padding-left: 3.6mm; font-size: 7.6pt; line-height: 1.4; }
+  .box ul li { margin-bottom: .4mm; }
+  .paths { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2mm; }
+  .path { border-top: 3px solid var(--bluegray); background: var(--bluegray-light); padding: 1.6mm 2.2mm; border-radius: 0 0 1.5mm 1.5mm; }
+  .path.hot { border-top-color: var(--coral); background: var(--coral-light); }
+  .path .k { font-size: 6.8pt; font-weight: 700; color: var(--muted); }
+  .path .t { font-weight: 700; font-size: 8.8pt; margin: .2mm 0 .5mm; }
+  .path .d { font-size: 7.3pt; color: var(--muted); line-height: 1.35; }
+
+  /* ---------- 実績 ---------- */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; }
+  .stat { background: var(--bg); border-radius: 1.5mm; padding: 1.4mm 2mm; text-align: center; }
+  .stat .v { font-size: 12.5pt; font-weight: 700; color: var(--coral-dark); line-height: 1.15; }
+  .stat .l { font-size: 7.4pt; margin-top: .4mm; font-weight: 700; }
+  .stat .s { font-size: 6.8pt; color: var(--muted); }
+
+  /* ---------- フッター ---------- */
+  .footer { margin-top: auto; border-top: 1px solid var(--line); padding-top: 1.4mm; display: flex; justify-content: space-between; align-items: flex-end; gap: 4mm; font-size: 7.2pt; color: var(--muted); }
+  .footer .contact { color: var(--ink); }
+  .footer .contact b { font-size: 8pt; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ヘッダー -->
+  <div class="header">
+    <div>
+      <div class="eyebrow">台湾市場進出プログラム｜<span data-cfg="eventName"></span></div>
+      <h1>台湾テスト販売パッケージ</h1>
+      <div class="subtitle">在庫リスクを最小限に抑え、<strong>3ヶ月</strong>で台湾市場の手応えを「数字」で確認します。</div>
+    </div>
+    <div class="brand">
+      <img src="../../assets/kazakaze-logo-ig.jpg" alt="KAZAKAZE">
+      <div class="co" data-cfg="companyJa"></div>
+    </div>
+  </div>
+
+  <!-- リード -->
+  <div class="lead">
+    台湾に興味はある。しかし、代理店探し・在庫リスク・現地法規・言語の壁で止まっていませんか。私たちはコンサルタントではなく、<strong>台湾で実際に自社ブランドを販売している「当事者」</strong>です。御社の商品を当社の台湾倉庫でお預かりし（<strong>商品の所有権は御社のまま</strong>）、当社の既存チャネルで3ヶ月間テスト販売。結果はすべて数字でご報告します。
+  </div>
+
+  <!-- 仕組み -->
+  <section>
+    <h2>仕組み｜委託販売モデル</h2>
+    <div class="flow">
+      <div class="step"><div class="n">STEP 1</div><div class="t">御社（日本）</div><div class="d">商品の発送・基本情報のご提供（日本語のままで可）</div></div>
+      <div class="arrow">›</div>
+      <div class="step"><div class="n">STEP 2</div><div class="t">当社 台湾倉庫</div><div class="d">保管・出荷・在庫管理。所有権は御社のまま</div></div>
+      <div class="arrow">›</div>
+      <div class="step hl"><div class="n">STEP 3</div><div class="t">台湾主要EC・実店舗で販売</div><div class="d">Shopee 3店舗／momo／Coupang／7-ELEVEN 予約販売・SOGO 催事</div></div>
+      <div class="arrow">›</div>
+      <div class="step"><div class="n">STEP 4</div><div class="t">御社へ報告</div><div class="d">月次レポート（日本語）・売上送金・市場評価データ</div></div>
+    </div>
+    <div class="note">※ 輸入手続き、および台湾側の食品／化粧品等の法規対応は、事前審査で可否と費用を確認したうえで開始します。</div>
+  </section>
+
+  <!-- パッケージ内容 + 価格 -->
+  <div class="cols cols-2">
+    <section>
+      <h2>パッケージ内容（3ヶ月）</h2>
+      <ul class="items">
+        <li><div class="num">1</div><div><div class="t">商品ページの中国語（繁体字）ローカライズ</div><div class="d">日本語資料のままで結構です。台湾の消費者に「買う理由」が伝わる文脈へ翻訳・再構成します。</div></div></li>
+        <li><div class="num">2</div><div><div class="t">台湾主要ECへの出品・運営</div><div class="d">自社 Shopee 3店舗（職日生・香氛家・KAZAKAZE）を中心に出品。販促イベント・クーポン・広告運用を含みます。</div></div></li>
+        <li><div class="num">3</div><div><div class="t">保管・出荷・カスタマー対応</div><div class="d">台湾倉庫での保管、Shopee 翌日配送、中国語での問い合わせ・返品・レビュー対応。</div></div></li>
+        <li><div class="num">4</div><div><div class="t">月次販売レポート（日本語）</div><div class="d">売上・注文数・客単価・広告データ・レビューの要点を毎月ご報告。</div></div></li>
+        <li><div class="num">5</div><div><div class="t">終了時：台湾市場評価レポート＆展開プランのご提案</div><div class="d">継続・総代理・撤退の判断材料を数字で。次の一手をセットでご提案します。</div></div></li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="price">
+        <div class="cap">テスト販売パッケージ（3ヶ月・一括）</div>
+        <div class="reg">通常価格 <s>JPY <span data-cfg="priceRegular"></span></s>（税別）</div>
+        <div class="big">JPY <span data-cfg="priceSpecial"></span><small>（税別）</small></div>
+        <div class="tag">商談会ご優待価格｜<span data-cfg="validUntil"></span>までのお申込み</div>
+        <div class="inc">
+          <b>含まれるもの：</b>ローカライズ／出品・運営／保管・出荷／カスタマー対応／月次レポート／終了時評価レポート<br>
+          <b>別途実費：</b>国際送料、輸入関税・諸税、台湾側の検査・登録費用、広告費（任意）
+        </div>
+      </div>
+      <div class="fees">
+        <div class="h">販売手数料（純売上に対する段階制）</div>
+        <table class="comm" id="commTable"></table>
+        <div class="note" style="margin-top:.6mm">月間出荷件数ベース。EC プラットフォーム手数料・決済手数料を含む。純売上＝受注額 − キャンセル − 返品返金 − 値引き。</div>
+      </div>
+    </section>
+  </div>
+
+  <!-- オプション + テスト後の展開 -->
+  <div class="cols cols-2e">
+    <section>
+      <h2>オプション｜食品・化粧品 法規対応</h2>
+      <div class="box warn">
+        <div class="h">該当商品は本オプションが必須です</div>
+        <ul>
+          <li>台湾では<b>輸入者が食品衛生・化粧品法規の責任</b>を負います。当社が輸入者となるため、事前の適合確認なしには販売できません。</li>
+          <li><b>食品：</b>TFDA 輸入検査対応、中国語ラベル作成、成分・表示の適合確認</li>
+          <li><b>化粧品：</b>製品登録、中国語ラベル、広告表現の法規チェック</li>
+          <li><b>費用：</b>JPY <span data-cfg="optionPriceFrom"></span>〜（税別。カテゴリ・SKU 数により個別お見積り）</li>
+          <li><b>ご用意いただくもの：</b>成分表・規格書、製造工程情報、PL 保険（製造物責任保険）加入証明</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>テスト後の展開</h2>
+      <div class="paths">
+        <div class="path"><div class="k">PLAN A</div><div class="t">年間 EC 運営契約</div><div class="d">Shopee 3店舗〜全通路（momo・Coupang・コンビニ・百貨店）。年間運営費 <span data-cfg="annualFeeRange"></span> ＋ 段階制手数料。</div></div>
+        <div class="path hot"><div class="k">PLAN B</div><div class="t">総代理契約</div><div class="d">販売基準を満たした場合、当社が台湾総代理として在庫を買い取り本格展開。実績：UMAMI COLA 台湾総代理。</div></div>
+        <div class="path"><div class="k">PLAN C</div><div class="t">撤退</div><div class="d">残在庫は御社へ返送、または台湾内で処分（実費のみ）。違約金・追加費用はありません。</div></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- 実績 -->
+  <section>
+    <h2>当社について｜台湾 EC 運営 6年の実績</h2>
+    <div class="stats">
+      <div class="stat"><div class="v">NT$4,436万</div><div class="l">2025年 年商（約2億円）</div><div class="s">前年比 +32.8%</div></div>
+      <div class="stat"><div class="v">Shopee Award</div><div class="l">蝦皮 金選賣家 受賞</div><div class="s">自社3店舗 フォロワー合計 約17万</div></div>
+      <div class="stat"><div class="v">5 チャネル</div><div class="l">Shopee・momo・Coupang・7-ELEVEN・SOGO</div><div class="s">EC から実店舗まで一気通貫</div></div>
+      <div class="stat"><div class="v">日本ブランド多数</div><div class="l">CICIBELLA・HIBI・HETRAS・MASCLUB</div><div class="s">UMAMI COLA 台湾総代理</div></div>
+    </div>
+  </section>
+
+  <!-- 準備 + 事前審査 -->
+  <div class="cols cols-2e">
+    <section>
+      <h2>御社にご用意いただくもの</h2>
+      <div class="box">
+        <ul>
+          <li>商品基本情報・画像素材（日本語のままで結構です）</li>
+          <li>テスト用商品（数量は事前審査時にご相談）</li>
+          <li>成分表・規格書（食品・化粧品の場合）</li>
+          <li>希望小売価格帯、値引き・セール参加の可否</li>
+        </ul>
+      </div>
+    </section>
+    <section>
+      <h2>事前審査について</h2>
+      <div class="box">
+        <ul>
+          <li>本パッケージは<b>審査制</b>です。台湾市場との相性、規制対応の可否と費用を事前に確認し、審査通過後にご契約となります。</li>
+          <li>審査は<b>無料</b>。商品情報のご提供から<b>5営業日以内</b>にご回答します。</li>
+          <li>食品・化粧品・電気製品は法規対応オプションの要否を審査時にご案内します。</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <!-- フッター -->
+  <div class="footer">
+    <div class="contact"><b data-cfg="companyJa"></b>　担当：<span data-cfg="contactName"></span>　Email：<span data-cfg="contactEmail"></span>　<span class="muted" data-cfg="contactNote"></span></div>
+    <div>本資料の価格はすべて税別です。優待価格は <span data-cfg="validUntil"></span> までのお申込みに適用。<span data-cfg="version"></span></div>
+  </div>
+
+</div>
+
+<script>
+  document.querySelectorAll("[data-cfg]").forEach(el => { el.textContent = CONFIG[el.dataset.cfg] ?? ""; });
+  document.getElementById("commTable").innerHTML = CONFIG.commission
+    .map(r => `<tr><td>${r.range}</td><td>${r.rate}</td></tr>`).join("");
+</script>
+</body>
+</html>
